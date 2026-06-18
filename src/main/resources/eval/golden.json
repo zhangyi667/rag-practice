@@ -1,0 +1,17 @@
+[
+  {
+    "question": "What is cosine similarity?",
+    "expectedSources": ["sample.txt"],
+    "expectedKeywords": ["angle", "vectors"]
+  },
+  {
+    "question": "Why do we chunk documents?",
+    "expectedSources": ["sample.txt"],
+    "expectedKeywords": ["embedding", "retrieval"]
+  },
+  {
+    "question": "What does RAG stand for?",
+    "expectedSources": ["sample.txt"],
+    "expectedKeywords": ["retrieval", "generation"]
+  }
+]

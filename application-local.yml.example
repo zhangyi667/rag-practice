@@ -1,0 +1,9 @@
+# Copy to application-local.yml and fill in your keys.
+# This file is gitignored — safe for secrets.
+
+spring:
+  ai:
+    openai:
+      api-key: sk-REPLACE_ME
+    anthropic:
+      api-key: sk-ant-REPLACE_ME

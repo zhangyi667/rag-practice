@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What changed for Dagon in patch 7.41d?",
+    "expectedSources": ["dota-7.41d.txt"],
+    "expectedKeywords": ["recipe", "1100", "total cost"]
+  },
+  {
+    "question": "What does Smoke of Deceit now do when used in 7.41d?",
+    "expectedSources": ["dota-7.41d.txt"],
+    "expectedKeywords": ["chat", "allied"]
+  },
+  {
+    "question": "What changed about Black King Bar in 7.41b?",
+    "expectedSources": ["dota-7.41b.txt"],
+    "expectedKeywords": ["Avatar", "duration", "fixed"]
+  },
+  {
+    "question": "How did Anti-Mage's base movement speed change in 7.41a?",
+    "expectedSources": ["dota-7.41a.txt"],
+    "expectedKeywords": ["310", "315"]
+  },
+  {
+    "question": "What was changed about Anti-Mage's base armor in 7.41?",
+    "expectedSources": ["dota-7.41.txt"],
+    "expectedKeywords": ["armor", "increased"]
+  },
+  {
+    "question": "What changed for Boots of Bearing in 7.41?",
+    "expectedSources": ["dota-7.41.txt"],
+    "expectedKeywords": ["Intelligence", "Swiftness", "Endurance"]
+  },
+  {
+    "question": "How was Mage Slayer's damage bonus changed in 7.41d?",
+    "expectedSources": ["dota-7.41d.txt"],
+    "expectedKeywords": ["+15", "+12"]
+  },
+  {
+    "question": "What changed about Tinker's base health regen in 7.41?",
+    "expectedSources": ["dota-7.41.txt"],
+    "expectedKeywords": ["health regen", "0.5"]
+  },
+  {
+    "question": "What changed for Invoker's base intelligence in 7.41a?",
+    "expectedSources": ["dota-7.41a.txt"],
+    "expectedKeywords": ["Intelligence", "20", "22"]
+  },
+  {
+    "question": "What change was made to Dire Fountain in 7.41d?",
+    "expectedSources": ["dota-7.41d.txt"],
+    "expectedKeywords": ["Rejuvenation", "radius"]
+  }
+]

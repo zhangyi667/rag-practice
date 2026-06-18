@@ -1,0 +1,27 @@
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+.vscode/
+
+.DS_Store
+
+# Claude Code session metadata
+.claude/
+
+# Local config / secrets
+application-local.yml
+.env
+
+# Vector store persistence
+vectorstore.json
+data/
+
+# Uploaded files
+uploads/
